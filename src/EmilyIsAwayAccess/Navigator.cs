@@ -349,8 +349,11 @@ namespace EmilyIsAwayAccess
                 Focus(0);
             else if (Input.GetKeyDown(KeyCode.End) && !inInput && !Keys.Ctrl())   // Ctrl+End reads the latest chat line
                 Focus(_items.Count - 1);
-            else if (!ChatHasFocus && !inInput && (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter) || Input.GetKeyDown(KeyCode.Space)))
-                Activate();
+            // In the chat window Enter is the game's Send key only while a reply is being typed
+            // (then Ctrl+Enter presses the taskbar button); otherwise Enter presses it.
+            else if (!inInput && (!ChatHasFocus || !Keys.TypingReply() || Keys.Ctrl())
+                     && (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter) || Input.GetKeyDown(KeyCode.Space)))
+            { Activate(); Keys.UseKey(); }
             if (_index != before) Keys.UseKey();   // a Ctrl+arrow while typing doesn't type a letter too
         }
 

@@ -4,6 +4,7 @@
 
 ### Fixed
 
+- From the chat window, pressing Enter on the taskbar's buddy list button did nothing, so you couldn't get to the buddy list to hear people's profiles and away messages. Enter now presses taskbar buttons whenever no reply is being typed; while one is, Enter still sends it and Ctrl+Enter presses the button.
 - While a reply was being typed, the mod's letter keys (c, r, i, b, m) still did mod things and the arrow keys moved around the taskbar. Now every key just types the reply then, from picking it until it's sent, and the same in the sign-in boxes. Hold Ctrl to use a mod key while typing: Ctrl+c, Ctrl+r, Ctrl+i, Ctrl+b, Ctrl+m, and Ctrl with Up, Down and Home. A key the mod uses no longer also types a letter. Page Up, Page Down and Ctrl+End still read the chat at any time.
 
 ## 1.0 (2026-11-06)

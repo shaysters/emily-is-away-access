@@ -78,7 +78,7 @@ The whole game is a chat with Emily on an old instant messenger, one chapter per
 Notes:
 
 - While a reply is being typed (from picking it until it's sent), every key types it and the mod's keys stay quiet. To use a mod key then, hold Ctrl: Ctrl+c, Ctrl+r, Ctrl+i, Ctrl+b and Ctrl+m work, and so do Ctrl with Up, Down and Home. The same goes while you're typing in a sign-in box. Page Up, Page Down and Ctrl+End always read back through the chat, and don't type a letter.
-- In the chat window, when no reply is being typed, Up and Down move between the two taskbar buttons (buddy list and chat).
+- In the chat window, when no reply is being typed, Up and Down move between the two taskbar buttons (buddy list and chat), and Enter presses one. Open the buddy list this way, then press Enter on a buddy to hear their profile. Only Emily can be chatted with; the other buddies have profiles and away messages but no chat, and offline buddies have nothing.
 - Pop-up alerts read their message and start on Cancel, so pressing Enter by accident can't reset your progress.
 - The chapter menu starts on your newest chapter. Choosing an older chapter asks first, because replaying it resets your progress to that chapter.
 
