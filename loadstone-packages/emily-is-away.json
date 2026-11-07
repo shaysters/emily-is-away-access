@@ -1,0 +1,18 @@
+{
+  "manifestVersion": 1,
+  "kind": "game",
+  "id": "emily-is-away",
+  "name": "Emily is Away",
+  "detect": {
+    "steam": {
+      "appId": 417860,
+      "dirName": "Emily is Away"
+    },
+    "markers": [
+      "emily is away.exe"
+    ]
+  },
+  "userData": {
+    "windows": "${localLow}/Kyle Seeley/Emily Is Away"
+  }
+}

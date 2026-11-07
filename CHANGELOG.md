@@ -1,0 +1,24 @@
+# Changelog
+
+## 1.0 (2026-11-06)
+
+The first release. Emily is Away can be played from start to finish with a screen reader: all five chapters, the ending, the secret icons and their achievements.
+
+### Added
+
+- Speech and braille through Prism: NVDA, JAWS and other screen readers, or Windows' own voices.
+- Chat: every message, sign-on, away message, "is typing..." and caption is read as it appears. Page Up, Page Down and Ctrl+End read back through the chat.
+- Replies: the three choices are read ("Reply with 1. ... 2. ... 3. ..."), and c repeats them. While you type, each word is read, anything your character erases is read as "erased ...", and the finished message is read before you press Enter.
+- Keyboard use of every window: the chapter menu, sign-in, buddy icon settings, buddy list, profiles, taskbar and pop-up alerts. The sign-in boxes read back each letter.
+- Pop-up alerts read their message and start on Cancel. The chapter menu starts on your newest chapter.
+- Buddy icons: a name and a short picture description for all 126 icons, in the icon settings and when each chat starts. b repeats them.
+- Secret icons: locked icons are listed, secret pages announce their page number, and unlocks are announced. An optional spoiler setting gives each locked icon a screen-name hint and says whether it earns an achievement.
+- Profiles and away messages are read; i opens your buddy's profile in the chat.
+- New Steam achievements are announced with their description. The John Cena scene's screen fade is described.
+- Mod settings on m: read each word, read the finished message, read erased text, read "is typing", Steam friends in the buddy list, secret icon hints, and update announcements. The chat waits while the list is open.
+- Update check: the chapter menu says when a newer version is out.
+- An installer (Loadstone) that also installs BepInEx and the BepInEx settings this game needs.
+
+### Changed
+
+- The game's habit of copying two of your real Steam friends into the Chapter 1 buddy list is off unless you turn it on in the settings.

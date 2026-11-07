@@ -1,0 +1,9 @@
+{
+  "mode": "single-mod",
+  "mod": "emily-is-away-access",
+  "title": "Emily is Away Access Installer",
+  "registries": [
+    "github:shaysters/emily-is-away-access"
+  ],
+  "lockRegistries": true
+}
