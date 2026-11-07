@@ -18,8 +18,11 @@ namespace EmilyIsAwayAccess
     // chapter title card.
     internal class Watcher : MonoBehaviour
     {
-        private DisplayManagerBehavior _dmb;
-        private ChatButtonsBehavior _buttons;
+        // Shared with Keys (is a reply being typed?). Found again after each scene load.
+        private static DisplayManagerBehavior _dmb;
+        private static ChatButtonsBehavior _buttons;
+        public static DisplayManagerBehavior Dmb => _dmb;
+        public static ChatButtonsBehavior Buttons => _buttons;
         private LoadingScreenBehavior _loading;
 
         private string _prevText = "";

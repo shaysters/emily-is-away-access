@@ -62,7 +62,7 @@ namespace EmilyIsAwayAccess
         }
     }
 
-    // The settings list. M opens it; Up/Down move, Enter/Space/Left/Right switch an
+    // The settings list. M opens it (Ctrl+M while typing); Up/Down move, Enter/Space/Left/Right switch an
     // option on or off, Escape or M closes. While it is open the game's own keys
     // (typing, 1-3, Enter, Escape) are paused so nothing happens in the chat.
     internal class SettingsMenu : MonoBehaviour
@@ -81,7 +81,8 @@ namespace EmilyIsAwayAccess
             {
                 if (!Open)
                 {
-                    if (Input.GetKeyDown(KeyCode.M) && UIInput.selection == null && !BlocksKeys) Show();
+                    // m, or Ctrl+M while something is being typed (then m is a letter).
+                    if (Input.GetKeyDown(KeyCode.M) && (Keys.Ctrl() || !Keys.Typing()) && !BlocksKeys) { Keys.UseKey(); Show(); }
                     return;
                 }
                 if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.M)) { Close(); return; }
@@ -156,7 +157,9 @@ namespace EmilyIsAwayAccess
 
         private static bool Prefix(ref bool __result)
         {
-            if (!SettingsMenu.BlocksKeys) return true;
+            // Also skip the frame when the mod used the key (or Ctrl was pressed on its own),
+            // so a mod key doesn't type a letter of the reply too.
+            if (!SettingsMenu.BlocksKeys && !Keys.ModUsedKeyThisFrame && !Keys.CtrlDownAlone()) return true;
             __result = true;  // still running; try again next frame
             return false;
         }

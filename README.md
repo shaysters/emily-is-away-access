@@ -20,7 +20,7 @@ It works with NVDA, JAWS and other Windows screen readers, and falls back to Win
 4. Choose **Install**. The installer also installs BepInEx, the mod loader the mod needs.
 5. Start Emily is Away from Steam as usual.
 
-When the game starts, a small window called **Emily Is Away Configuration** opens first, with the screen resolution, a Windowed checkbox, Play! and Quit. It's a normal Windows dialog, so your screen reader reads it. Press **Enter** to choose Play!. The mod says "Emily is Away Access 1.0 loaded" and then reads the chapter menu.
+When the game starts, a small window called **Emily Is Away Configuration** opens first, with the screen resolution, a Windowed checkbox, Play! and Quit. It's a normal Windows dialog, so your screen reader reads it. Press **Enter** to choose Play!. The mod says "Emily is Away Access" and its version, "loaded", and then reads the chapter menu.
 
 If the installer won't start and mentions `VCRUNTIME140.dll`, install the [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe) and try again.
 
@@ -77,14 +77,14 @@ The whole game is a chat with Emily on an old instant messenger, one chapter per
 
 Notes:
 
-- While you type a reply, every key also types a letter of it in the game, including the mod's keys. That's harmless: the reply is already decided, and nothing is sent until you press Enter.
-- In the chat window, Up and Down move between the two taskbar buttons (buddy list and chat).
+- While a reply is being typed (from picking it until it's sent), every key types it and the mod's keys stay quiet. To use a mod key then, hold Ctrl: Ctrl+c, Ctrl+r, Ctrl+i, Ctrl+b and Ctrl+m work, and so do Ctrl with Up, Down and Home. The same goes while you're typing in a sign-in box. Page Up, Page Down and Ctrl+End always read back through the chat, and don't type a letter.
+- In the chat window, when no reply is being typed, Up and Down move between the two taskbar buttons (buddy list and chat).
 - Pop-up alerts read their message and start on Cancel, so pressing Enter by accident can't reset your progress.
 - The chapter menu starts on your newest chapter. Choosing an older chapter asks first, because replaying it resets your progress to that chapter.
 
 ## Settings
 
-Press **m** anywhere in the game, except while typing in the sign-in boxes. Use Up and Down to move. Enter, Space, Left or Right turns a setting on or off. Escape or **m** closes the list. While the list is open the chat waits, so your keys don't type into your reply or pick a choice. Changes are saved immediately.
+Press **m** anywhere in the game, or **Ctrl+m** while you're typing (a reply or a sign-in box). Use Up and Down to move. Enter, Space, Left or Right turns a setting on or off. Escape or **m** closes the list. While the list is open the chat waits, so your keys don't type into your reply or pick a choice. Changes are saved immediately.
 
 - **Read each word while typing** (on by default): read each word of your reply as it's typed.
 - **Read the finished message before sending** (on by default): say "Ready to send" and the whole message. With this off, your message is read when it's sent instead.

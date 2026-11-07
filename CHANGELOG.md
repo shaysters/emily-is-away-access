@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 (2026-11-07)
+
+### Fixed
+
+- While a reply was being typed, the mod's letter keys (c, r, i, b, m) still did mod things and the arrow keys moved around the taskbar. Now every key just types the reply then, from picking it until it's sent, and the same in the sign-in boxes. Hold Ctrl to use a mod key while typing: Ctrl+c, Ctrl+r, Ctrl+i, Ctrl+b, Ctrl+m, and Ctrl with Up, Down and Home. A key the mod uses no longer also types a letter. Page Up, Page Down and Ctrl+End still read the chat at any time.
+
 ## 1.0 (2026-11-06)
 
 The first release. Emily is Away can be played from start to finish with a screen reader: all five chapters, the ending, the secret icons and their achievements.

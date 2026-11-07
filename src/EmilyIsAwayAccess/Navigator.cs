@@ -337,7 +337,9 @@ namespace EmilyIsAwayAccess
         private void HandleKeys()
         {
             if (_items.Count == 0 || SettingsMenu.BlocksKeys) return;
+            if (Keys.TypingReply() && !Keys.Ctrl()) return;   // every key types the reply; Ctrl+arrows move
             bool inInput = _index >= 0 && _index < _items.Count && _items[_index].IsInput;
+            int before = _index;
 
             if (Input.GetKeyDown(KeyCode.DownArrow) || (TabDown() && !Shift()))
                 Next();
@@ -345,10 +347,11 @@ namespace EmilyIsAwayAccess
                 Prev();
             else if (Input.GetKeyDown(KeyCode.Home) && !inInput)
                 Focus(0);
-            else if (Input.GetKeyDown(KeyCode.End) && !inInput)
+            else if (Input.GetKeyDown(KeyCode.End) && !inInput && !Keys.Ctrl())   // Ctrl+End reads the latest chat line
                 Focus(_items.Count - 1);
             else if (!ChatHasFocus && !inInput && (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter) || Input.GetKeyDown(KeyCode.Space)))
                 Activate();
+            if (_index != before) Keys.UseKey();   // a Ctrl+arrow while typing doesn't type a letter too
         }
 
         private static bool Shift() { return Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift); }

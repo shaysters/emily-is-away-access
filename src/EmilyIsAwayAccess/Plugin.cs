@@ -10,7 +10,7 @@ namespace EmilyIsAwayAccess
     {
         public const string Guid = "shaysters.emilyisaway.access";
         public const string Name = "Emily is Away Access";
-        public const string Version = "1.0.0";
+        public const string Version = "1.0.1";
 
         internal static ManualLogSource Log;
 
