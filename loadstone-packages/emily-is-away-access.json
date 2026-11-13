@@ -10,7 +10,8 @@
   "game": "emily-is-away",
   "distributions": {
     "steam": "supported",
-    "standalone": "untested"
+    "itch": "supported",
+    "standalone": "supported"
   },
   "dependencies": [
     {

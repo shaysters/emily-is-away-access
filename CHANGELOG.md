@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.2 (2026-11-12)
+
+### Added
+
+- The itch.io copy of Emily is Away (version 1.1, on an older Unity) is supported. The installer accepts it when you choose its folder with Browse.
+
+### Changed
+
+- The mod now applies its game hooks one group at a time, so a hook that can't apply on some copy of the game is skipped and the rest of the mod still works.
+- The update check works on both copies: if the game can't reach GitHub itself, it asks Windows to.
+
 ## 1.0.1 (2026-11-07)
 
 ### Fixed

@@ -60,3 +60,12 @@ the mod never starts. `game/BepInEx.cfg` sets the entry point to the game's own
 - `UpdateCheck.cs` — reads `loadstone-release.json` from the latest GitHub release.
 - `Hotkeys.cs` — review and repeat keys.
 - `Speech/` — the Prism wrapper and `Say`, which logs every line as `SAY:` in `BepInEx\LogOutput.log`.
+
+## Building for both copies of the game
+
+The Steam copy is Unity 2017.4; the itch.io copy is version 1.1 on Unity 4.6. One DLL serves both: it's
+built against the itch.io copy's `UnityEngine.dll`, `UnityEngine.UI.dll` and `Assembly-CSharp.dll`
+(Unity 2017 still answers for the old single `UnityEngine.dll`). Put those three files in `lib/unity-4.6`
+(they're the game's and Unity's files, so they aren't in the repository), or pass `-p:EngineDir=<folder>`.
+Things only the Steam version has (Steamworks, `EffectsBehavior`, the last twelve secret icons) are reached
+by name or number, and `SafePatch` skips hooks whose target isn't there.

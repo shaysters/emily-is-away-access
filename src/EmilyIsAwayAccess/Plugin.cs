@@ -10,7 +10,7 @@ namespace EmilyIsAwayAccess
     {
         public const string Guid = "shaysters.emilyisaway.access";
         public const string Name = "Emily is Away Access";
-        public const string Version = "1.0.1";
+        public const string Version = "1.0.2";
 
         internal static ManualLogSource Log;
 
@@ -23,9 +23,15 @@ namespace EmilyIsAwayAccess
         private void Awake()
         {
             Log = Logger;
+            try { StartUp(); }
+            catch (System.Exception e) { Log.LogError("Start-up failed: " + e); }
+        }
+
+        private void StartUp()
+        {
             Prism.Init(Log);
             Settings.Load();
-            new Harmony(Guid).PatchAll(typeof(Plugin).Assembly);
+            SafePatch.All(new Harmony(Guid), typeof(Plugin).Assembly, Log);
             gameObject.AddComponent<Watcher>();
             gameObject.AddComponent<Navigator>();
             gameObject.AddComponent<Hotkeys>();

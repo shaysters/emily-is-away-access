@@ -9,7 +9,7 @@ It works with NVDA, JAWS and other Windows screen readers, and falls back to Win
 
 ## Requirements
 
-- Emily is Away for Windows, from Steam: <https://store.steampowered.com/app/417860/Emily_is_Away/>
+- Emily is Away for Windows, from Steam (<https://store.steampowered.com/app/417860/Emily_is_Away/>) or itch.io (<https://kyleseeley23.itch.io/emilyisaway>). Both are free.
 - A screen reader such as NVDA or JAWS (optional; without one, the mod uses Windows' built-in speech).
 
 ## Installing
@@ -23,6 +23,12 @@ It works with NVDA, JAWS and other Windows screen readers, and falls back to Win
 When the game starts, a small window called **Emily Is Away Configuration** opens first, with the screen resolution, a Windowed checkbox, Play! and Quit. It's a normal Windows dialog, so your screen reader reads it. Press **Enter** to choose Play!. The mod says "Emily is Away Access" and its version, "loaded", and then reads the chapter menu.
 
 If the installer won't start and mentions `VCRUNTIME140.dll`, install the [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe) and try again.
+
+### Copies from itch.io
+
+The mod also supports the itch.io copy of Emily is Away. The installer finds Steam copies by itself; for the itch.io copy, use the Browse button and choose the folder you unzipped the game into (the one that contains `emily is away.exe`). If you use the itch app, the game is in a folder named after it inside `%APPDATA%\itch\apps` (typing `%APPDATA%` in File Explorer's address bar takes you to your AppData\Roaming folder).
+
+The itch.io copy is version 1.1 of the game, from before the Steam version added the last twelve secret buddy icons (John Cena, Nyan Cat, Portal and the rest) and Steam achievements. Everything else, including the mod, works the same.
 
 ### Updating and uninstalling
 

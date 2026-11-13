@@ -115,21 +115,21 @@ namespace EmilyIsAwayAccess
             { BuddyIconType.SecretGrimecraft, "Grimecraft: a big red Roman numeral IV on black" },
             { BuddyIconType.SecretUndertale, "Undertale: Flowey the flower's grinning white face, on black" },
             { BuddyIconType.SecretDoge, "Doge: the Shiba Inu dog looking sideways, on blue" },
-            { BuddyIconType.SecretJohnCena, "John Cena: JOHN CENA in green and white on dark green" },
-            { BuddyIconType.SecretNyanCat, "Nyan Cat: a grey cat in a pink pop-tart with a rainbow trail, in space" },
-            { BuddyIconType.SecretPortal, "Portal: a blue portal and an orange portal" },
-            { BuddyIconType.SecretClippy, "Clippy: the Microsoft Office paperclip with eyes" },
+            { LaterIcons.SecretJohnCena, "John Cena: JOHN CENA in green and white on dark green" },
+            { LaterIcons.SecretNyanCat, "Nyan Cat: a grey cat in a pink pop-tart with a rainbow trail, in space" },
+            { LaterIcons.SecretPortal, "Portal: a blue portal and an orange portal" },
+            { LaterIcons.SecretClippy, "Clippy: the Microsoft Office paperclip with eyes" },
             { BuddyIconType.SecretSigurRos, "Sigur Ros: a pale outline of a curled-up figure on dark blue" },
             { BuddyIconType.SecretKreygasm, "Kreygasm: the face emote with eyes shut and mouth open, on purple" },
-            { BuddyIconType.SecretPewDiePie, "PewDiePie: a purple face with a big open mouth" },
-            { BuddyIconType.SecretSSundee, "SSundee: a blocky face with black sunglasses" },
-            { BuddyIconType.SecretSqueezie, "Squeezie: a blue S on white" },
+            { LaterIcons.SecretPewDiePie, "PewDiePie: a purple face with a big open mouth" },
+            { LaterIcons.SecretSSundee, "SSundee: a blocky face with black sunglasses" },
+            { LaterIcons.SecretSqueezie, "Squeezie: a blue S on white" },
             { BuddyIconType.SecretJackSepticEye, "Jacksepticeye: a big green eye" },
             { BuddyIconType.SecretKindaFunny, "Kinda Funny: a blue smiling face outline on white" },
             { BuddyIconType.SecretPokemon, "Pokemon: a red and white Poke Ball" },
-            { BuddyIconType.SecretTF2, "Team Fortress 2: the brown TF2 logo on dark grey" },
-            { BuddyIconType.SecretRust, "Rust: a black symbol on rusty red" },
-            { BuddyIconType.SecretGTA, "Grand Theft Auto, Vice City: pink and white lettering on blue" },
+            { LaterIcons.SecretTF2, "Team Fortress 2: the brown TF2 logo on dark grey" },
+            { LaterIcons.SecretRust, "Rust: a black symbol on rusty red" },
+            { LaterIcons.SecretGTA, "Grand Theft Auto, Vice City: pink and white lettering on blue" },
             { BuddyIconType.SecretKingdomHearts, "Kingdom Hearts: a blue heart outline with a gold crown and key" },
             { BuddyIconType.SecretFNAF, "Five Nights at Freddy's: a dark close-up of the bear animatronic" },
             { BuddyIconType.SecretElderScrolls, "The Elder Scrolls: a dark triangle crest on gold" },
@@ -143,9 +143,9 @@ namespace EmilyIsAwayAccess
             { BuddyIconType.SecretSnowPatrol, "Snow Patrol: a pale tree over a brown landscape" },
             { BuddyIconType.SecretStrokes, "The Strokes: a black and white close-up of a hand" },
             { BuddyIconType.SecretArcadeFire, "Arcade Fire: a branch above the letters A.F. on brown" },
-            { BuddyIconType.SecretASevenfold, "Avenged Sevenfold: a grey skull between the letters A and S" },
+            { LaterIcons.SecretASevenfold, "Avenged Sevenfold: a grey skull between the letters A and S" },
             { BuddyIconType.SecretDFA1979, "Death From Above 1979: DFA in black above two black figures on pink" },
-            { BuddyIconType.SecretDodger, "Dodger: a white face with a rainbow cap" },
+            { LaterIcons.SecretDodger, "Dodger: a white face with a rainbow cap" },
             { BuddyIconType.SecretMushroom11, "Mushroom 11: a green mushroom shape on black" },
             { BuddyIconType.SecretProdigy, "The Prodigy: a pixel creature with a red hat on cream" },
             { BuddyIconType.SecretRadiohead, "Radiohead: RADIOHEAD in white on red and blue" },
@@ -180,12 +180,12 @@ namespace EmilyIsAwayAccess
             { BuddyIconType.SecretKindaFunny, "kindafunny" }, { BuddyIconType.SecretJackSepticEye, "jackseptic" },
             { BuddyIconType.SecretDoge, "doge" }, { BuddyIconType.SecretKreygasm, "kreygasm" },
             { BuddyIconType.SecretPokemon, "pokemon" }, { BuddyIconType.SecretDeathCab, "deathcab" },
-            { BuddyIconType.SecretRust, "rust" }, { BuddyIconType.SecretTF2, "fortress" },
-            { BuddyIconType.SecretPortal, "portal" }, { BuddyIconType.SecretGTA, "vicecity" },
-            { BuddyIconType.SecretDodger, "dodger" }, { BuddyIconType.SecretSSundee, "ssundee" },
-            { BuddyIconType.SecretPewDiePie, "pewdiepie" }, { BuddyIconType.SecretSqueezie, "squeezie" },
-            { BuddyIconType.SecretClippy, "clippy" }, { BuddyIconType.SecretNyanCat, "nyancat" },
-            { BuddyIconType.SecretJohnCena, "johncena" }, { BuddyIconType.SecretASevenfold, "sevenfold" },
+            { LaterIcons.SecretRust, "rust" }, { LaterIcons.SecretTF2, "fortress" },
+            { LaterIcons.SecretPortal, "portal" }, { LaterIcons.SecretGTA, "vicecity" },
+            { LaterIcons.SecretDodger, "dodger" }, { LaterIcons.SecretSSundee, "ssundee" },
+            { LaterIcons.SecretPewDiePie, "pewdiepie" }, { LaterIcons.SecretSqueezie, "squeezie" },
+            { LaterIcons.SecretClippy, "clippy" }, { LaterIcons.SecretNyanCat, "nyancat" },
+            { LaterIcons.SecretJohnCena, "johncena" }, { LaterIcons.SecretASevenfold, "sevenfold" },
         };
 
         // Secret icons that earn a Steam achievement when you chat with them in chapter 1.
@@ -194,8 +194,8 @@ namespace EmilyIsAwayAccess
             BuddyIconType.SecretElegy, BuddyIconType.SecretHalflife, BuddyIconType.SecretStanley,
             BuddyIconType.SecretZelda, BuddyIconType.SecretFallout, BuddyIconType.SecretUndertale,
             BuddyIconType.SecretDoge, BuddyIconType.SecretKappa, BuddyIconType.SecretIsaac,
-            BuddyIconType.SecretDota, BuddyIconType.SecretSigurRos, BuddyIconType.SecretNyanCat,
-            BuddyIconType.SecretPortal, BuddyIconType.SecretClippy, BuddyIconType.SecretJohnCena,
+            BuddyIconType.SecretDota, BuddyIconType.SecretSigurRos, LaterIcons.SecretNyanCat,
+            LaterIcons.SecretPortal, LaterIcons.SecretClippy, LaterIcons.SecretJohnCena,
         };
 
         public static string Keyword(BuddyIconType type)
@@ -228,5 +228,23 @@ namespace EmilyIsAwayAccess
             if (n.StartsWith("Secret")) n = n.Substring(6);
             return Nav.Humanize(n);
         }
+    }
+    // Buddy icons added to the game after version 1.1 (the itch.io copy has 1.1). Named by
+    // number so the mod builds against 1.1 and still knows them on the Steam copy, which
+    // added them at the end of the list.
+    internal static class LaterIcons
+    {
+        public const BuddyIconType SecretRust = (BuddyIconType)114;
+        public const BuddyIconType SecretTF2 = (BuddyIconType)115;
+        public const BuddyIconType SecretPortal = (BuddyIconType)116;
+        public const BuddyIconType SecretGTA = (BuddyIconType)117;
+        public const BuddyIconType SecretDodger = (BuddyIconType)118;
+        public const BuddyIconType SecretSSundee = (BuddyIconType)119;
+        public const BuddyIconType SecretPewDiePie = (BuddyIconType)120;
+        public const BuddyIconType SecretSqueezie = (BuddyIconType)121;
+        public const BuddyIconType SecretClippy = (BuddyIconType)122;
+        public const BuddyIconType SecretNyanCat = (BuddyIconType)123;
+        public const BuddyIconType SecretJohnCena = (BuddyIconType)124;
+        public const BuddyIconType SecretASevenfold = (BuddyIconType)125;
     }
 }

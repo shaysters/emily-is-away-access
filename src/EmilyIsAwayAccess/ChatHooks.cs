@@ -167,21 +167,29 @@ namespace EmilyIsAwayAccess
     }
 
     // The John Cena icon's scene fades the screen to black while his theme plays.
-    [HarmonyPatch(typeof(EffectsBehavior), nameof(EffectsBehavior.FadeDimmer))]
+    // (EffectsBehavior is only in the Steam copy; on the itch.io copy these hooks are skipped.)
+    [HarmonyPatch]
     internal static class DimmerFadePatch
     {
+        private static bool Prepare() { return AccessTools.TypeByName("EffectsBehavior") != null; }
+        private static System.Reflection.MethodBase TargetMethod() { return AccessTools.Method(AccessTools.TypeByName("EffectsBehavior"), "FadeDimmer"); }
+
         private static void Prefix(bool shouldShow)
         {
             Say.Queue(shouldShow ? "The screen fades to black." : "The screen fades back in.");
         }
     }
 
-    [HarmonyPatch(typeof(EffectsBehavior), nameof(EffectsBehavior.SetDimmer))]
+    [HarmonyPatch]
     internal static class DimmerSetPatch
     {
-        private static void Prefix(EffectsBehavior __instance, bool isDim)
+        private static bool Prepare() { return AccessTools.TypeByName("EffectsBehavior") != null; }
+        private static System.Reflection.MethodBase TargetMethod() { return AccessTools.Method(AccessTools.TypeByName("EffectsBehavior"), "SetDimmer"); }
+
+        private static void Prefix(object __instance, bool isDim)
         {
-            bool dark = __instance.dimWidget.alpha > 0.5f;
+            UIWidget widget = Traverse.Create(__instance).Field("dimWidget").GetValue<UIWidget>();
+            bool dark = widget != null && widget.alpha > 0.5f;
             if (dark != isDim) Say.Queue(isDim ? "The screen goes black." : "The screen comes back.");
         }
     }
