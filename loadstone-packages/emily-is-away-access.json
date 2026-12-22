@@ -1,13 +1,14 @@
 {
   "manifestVersion": 1,
   "id": "emily-is-away-access",
-  "name": "Emily is Away Access",
-  "description": "Screen reader and braille accessibility for Emily is Away by Kyle Seeley. Reads every chat message, the reply choices and what you type, makes the sign-in, buddy icons, buddy list, profiles and menus work from the keyboard, and describes all the buddy icons. Plays all five chapters from start to finish.",
+  "name": "Emily is Away Hub",
+  "description": "Emily is Away Access is now part of Emily is Away Hub, one mod for all three Emily is Away games. Installing or updating here installs Emily is Away Hub and removes the old mod.",
   "authors": [
     "Shaysters",
     "Claude"
   ],
   "game": "emily-is-away",
+  "source": "github:shaysters/emily-is-away-hub",
   "distributions": {
     "steam": "supported",
     "itch": "supported",
@@ -25,23 +26,105 @@
   },
   "install": [
     {
+      "step": "delete-files",
+      "paths": [
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/EmilyIsAwayAccess.dll",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/settings.txt",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/prism.dll",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/NOTICE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/LICENSES/concurrentqueue/LICENSE.md",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/LICENSES/djinni/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/LICENSES/dr_wav/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/LICENSES/fmt/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/LICENSES/highway/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/LICENSES/moderncom/AUTHORS.md",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/LICENSES/moderncom/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/LICENSES/nvdaController/lgpl-2.1.txt",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/LICENSES/nvgt/LICENSE.md",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/LICENSES/prism/mpl-2.0.txt",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/Prism/LICENSES/simdutf/apache-2.0.txt",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/EmilyIsAwayTooAccess.dll",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/prism.dll",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/NOTICE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/LICENSES/concurrentqueue/LICENSE.md",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/LICENSES/djinni/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/LICENSES/dr_wav/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/LICENSES/fmt/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/LICENSES/highway/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/LICENSES/moderncom/AUTHORS.md",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/LICENSES/moderncom/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/LICENSES/nvdaController/lgpl-2.1.txt",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/LICENSES/nvgt/LICENSE.md",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/LICENSES/prism/mpl-2.0.txt",
+        "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess/Prism/LICENSES/simdutf/apache-2.0.txt",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/EmilyOnlineAccess.dll",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/prism.dll",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/LICENSE",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/NOTICE",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/LICENSES/concurrentqueue/LICENSE.md",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/LICENSES/djinni/LICENSE",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/LICENSES/dr_wav/LICENSE",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/LICENSES/fmt/LICENSE",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/LICENSES/highway/LICENSE",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/LICENSES/moderncom/AUTHORS.md",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/LICENSES/moderncom/LICENSE",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/LICENSES/nvdaController/lgpl-2.1.txt",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/LICENSES/nvgt/LICENSE.md",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/LICENSES/prism/mpl-2.0.txt",
+        "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess/Prism/LICENSES/simdutf/apache-2.0.txt",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/EmilyIsAway3Access.dll",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/prism.dll",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/NOTICE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/LICENSES/concurrentqueue/LICENSE.md",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/LICENSES/djinni/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/LICENSES/dr_wav/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/LICENSES/fmt/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/LICENSES/highway/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/LICENSES/moderncom/AUTHORS.md",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/LICENSES/moderncom/LICENSE",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/LICENSES/nvdaController/lgpl-2.1.txt",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/LICENSES/nvgt/LICENSE.md",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/LICENSES/prism/mpl-2.0.txt",
+        "${gameDir}/BepInEx/plugins/EmilyIsAway3Access/Prism/LICENSES/simdutf/apache-2.0.txt",
+        "${gameDir}/EmilyIsAwayAccess-README.md",
+        "${gameDir}/EmilyIsAwayAccess-CHANGELOG.md",
+        "${gameDir}/EmilyIsAwayTooAccess-README.md",
+        "${gameDir}/EmilyIsAwayTooAccess-CHANGELOG.md",
+        "${gameDir}/EmilyIsAway3Access-README.md",
+        "${gameDir}/EmilyIsAway3Access-CHANGELOG.md"
+      ]
+    },
+    {
       "step": "extract-archive",
       "routes": [
         {
-          "from": "BepInEx/plugins/EmilyIsAwayAccess/**",
-          "to": "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess"
+          "from": "BepInEx/plugins/EmilyIsAwayHub/**",
+          "to": "${gameDir}/BepInEx/plugins/EmilyIsAwayHub"
         },
         {
-          "from": "BepInEx/config/BepInEx.cfg",
-          "to": "${gameDir}/BepInEx/config/BepInEx.cfg"
+          "from": "EmilyOnline/BepInEx/plugins/EmilyIsAwayHub/**",
+          "to": "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyIsAwayHub",
+          "when": {
+            "fileExists": "${gameDir}/EmilyOnline/EmilyOnline.exe"
+          }
         },
         {
-          "from": "EmilyIsAwayAccess-README.md",
-          "to": "${gameDir}/EmilyIsAwayAccess-README.md"
+          "from": "For Emily is Away only/BepInEx/config/BepInEx.cfg",
+          "to": "${gameDir}/BepInEx/config/BepInEx.cfg",
+          "when": {
+            "fileExists": "${gameDir}/emily is away.exe"
+          }
         },
         {
-          "from": "EmilyIsAwayAccess-CHANGELOG.md",
-          "to": "${gameDir}/EmilyIsAwayAccess-CHANGELOG.md"
+          "from": "EmilyIsAwayHub-README.md",
+          "to": "${gameDir}/EmilyIsAwayHub-README.md"
+        },
+        {
+          "from": "EmilyIsAwayHub-CHANGELOG.md",
+          "to": "${gameDir}/EmilyIsAwayHub-CHANGELOG.md"
         }
       ]
     },
@@ -49,25 +132,44 @@
       "step": "expect",
       "checks": [
         {
-          "fileExists": "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/EmilyIsAwayAccess.dll",
-          "message": "The download didn't contain the mod (no EmilyIsAwayAccess.dll)."
+          "fileExists": "${gameDir}/BepInEx/plugins/EmilyIsAwayHub/EmilyIsAwayHub.dll",
+          "message": "The download didn't contain the mod (no EmilyIsAwayHub.dll)."
         },
         {
-          "fileExists": "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess/prism.dll",
+          "fileExists": "${gameDir}/BepInEx/plugins/EmilyIsAwayHub/prism.dll",
           "message": "The download didn't contain the speech library (no prism.dll)."
-        },
+        }
+      ]
+    },
+    {
+      "step": "expect",
+      "when": {
+        "fileExists": "${gameDir}/EmilyOnline/EmilyOnline.exe"
+      },
+      "checks": [
+        {
+          "fileExists": "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyIsAwayHub/EmilyIsAwayHub.dll",
+          "message": "The download didn't contain the mod for Emily Online."
+        }
+      ]
+    },
+    {
+      "step": "expect",
+      "when": {
+        "fileExists": "${gameDir}/emily is away.exe"
+      },
+      "checks": [
         {
           "fileExists": "${gameDir}/BepInEx/config/BepInEx.cfg",
-          "message": "The download didn't contain the BepInEx settings the game needs (no BepInEx.cfg)."
+          "message": "The download didn't contain the BepInEx settings Emily is Away needs (no BepInEx.cfg)."
         }
       ]
     }
   ],
-  "packaging": {
-    "artifacts": [
-      {
-        "file": "../dist/EmilyIsAwayAccess.zip"
-      }
-    ]
-  }
+  "cleanupLegacy": [
+    "${gameDir}/BepInEx/plugins/EmilyIsAwayAccess",
+    "${gameDir}/BepInEx/plugins/EmilyIsAwayTooAccess",
+    "${gameDir}/BepInEx/plugins/EmilyIsAway3Access",
+    "${gameDir}/EmilyOnline/BepInEx/plugins/EmilyOnlineAccess"
+  ]
 }
